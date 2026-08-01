@@ -1,1 +1,1 @@
-# Cuty
+# Cutify
